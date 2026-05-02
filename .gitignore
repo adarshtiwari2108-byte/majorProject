@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Node / React
+node_modules/
+build/
+dist/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
